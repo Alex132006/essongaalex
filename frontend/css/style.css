@@ -321,7 +321,7 @@ img {
   content: "✓";
   position: absolute;
   left: 0;
-  color: ffffff;
+      color: #ffffff;
   font-weight: 700;
 }
 .check-list.small li {

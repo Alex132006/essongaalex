@@ -1,92 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Types de sites web</title>
-    <link rel="stylesheet" href="../css/service.css">
+    <meta name="description"
+        content="Types de sites web que je peux développer — Alexandre ESSONGA, développeur Web à Brazzaville.">
+    <title>Types de sites web — Alexandre ESSONGA</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/service.css" />
 </head>
-<style></style>
 
 <body>
-    <div id="web-types" class="web-types">
-        <h3 class="subsection-title">Types de sites Web que je peux développer</h3>
-        <p class="section-intro small">
-            Ces catégories représentent des types de sites que je propose de développer.
-            Elles ne constituent pas des réalisations déjà terminées.
-        </p>
-
-        <div class="filters" role="tablist" aria-label="Filtrer les types de sites">
-            <button class="filter-btn active" data-filter="all">Tous</button>
-            <button class="filter-btn" data-filter="business">Entreprises</button>
-            <button class="filter-btn" data-filter="commerce">Commerce</button>
-            <button class="filter-btn" data-filter="services">Services</button>
-            <button class="filter-btn" data-filter="institution">Institutionnel</button>
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="../index.html#accueil" class="brand">Alexandre<span>ESSONGA</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+                <a href="../index.html#accueil" class="nav-link">Accueil</a>
+                <a href="../index.html#apropos" class="nav-link">À propos</a>
+                <a href="../index.html#services" class="nav-link">Services</a>
+                <a href="../index.html#competences" class="nav-link">Compétences</a>
+                <a href="projet.html" class="nav-link">Projets</a>
+                <a href="../index.html#contact" class="nav-link">Contact</a>
+            </nav>
         </div>
+    </header>
 
-        <div class="web-types-grid" id="webTypesGrid">
-            <!-- 15 cartes générées par le JavaScript -->
-        </div>
-    </div>
-    </div>
-    </section>
+    <main>
+        <section id="web-types" class="section">
+            <div class="container">
+                <h2 class="section-title">Types de sites Web que je peux développer</h2>
+                <p class="section-intro small">
+                    Ces catégories représentent des types de sites que je propose de développer.
+                    Elles ne constituent pas des réalisations déjà terminées.
+                </p>
 
-    <section id="competences" class="section">
-        <div class="container">
-            <h2 class="section-title">Compétences techniques</h2>
-            <div class="skills-grid">
-                <div class="card">
-                    <h3>Systèmes</h3>
-                    <ul class="tag-list">
-                        <li>Windows</li>
-                        <li>Linux / Ubuntu</li>
-                        <li>Windows Server</li>
-                        <li>Active Directory</li>
-                    </ul>
+                <div class="filters" role="tablist" aria-label="Filtrer les types de sites">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="business">Entreprises</button>
+                    <button class="filter-btn" data-filter="commerce">Commerce</button>
+                    <button class="filter-btn" data-filter="services">Services</button>
+                    <button class="filter-btn" data-filter="institution">Institutionnel</button>
                 </div>
-                <div class="card">
-                    <h3>Réseaux</h3>
-                    <ul class="tag-list">
-                        <li>TCP/IP</li>
-                        <li>Configuration routeurs</li>
-                        <li>Configuration commutateurs</li>
-                        <li>Administration réseau</li>
-                        <li>Sécurité informatique</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <h3>Développement</h3>
-                    <ul class="tag-list">
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                        <li>JavaScript</li>
-                        <li>MySQL</li>
-                        <li>Git</li>
-                        <li>GitHub</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <h3>Bureautique</h3>
-                    <ul class="tag-list">
-                        <li>Microsoft Word</li>
-                        <li>Microsoft Excel</li>
-                        <li>Microsoft PowerPoint</li>
-                    </ul>
-                </div>
-                <div class="card">
-                    <h3>Langues</h3>
-                    <ul class="tag-list">
-                        <li>Français</li>
-                        <li>Russe</li>
-                        <li>Anglais</li>
-                        <li>Lingala</li>
-                    </ul>
+
+                <div class="web-types-grid" id="webTypesGrid">
+                    <!-- 15 cartes générées par le JavaScript -->
                 </div>
             </div>
+        </section>
+
+        <section id="competences" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Compétences techniques</h2>
+                <div class="skills-grid">
+                    <div class="card">
+                        <h3>Systèmes</h3>
+                        <ul class="tag-list">
+                            <li>Windows</li>
+                            <li>Linux / Ubuntu</li>
+                            <li>Windows Server</li>
+                            <li>Active Directory</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Réseaux</h3>
+                        <ul class="tag-list">
+                            <li>TCP/IP</li>
+                            <li>Configuration routeurs</li>
+                            <li>Configuration commutateurs</li>
+                            <li>Administration réseau</li>
+                            <li>Sécurité informatique</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Développement</h3>
+                        <ul class="tag-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>MySQL</li>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Bureautique</h3>
+                        <ul class="tag-list>
+                            <li>Microsoft Word</li>
+                            <li>Microsoft Excel</li>
+                            <li>Microsoft PowerPoint</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Langues</h3>
+                        <ul class="tag-list">
+                            <li>Français</li>
+                            <li>Russe</li>
+                            <li>Anglais</li>
+                            <li>Lingala</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div>
+                <p class="brand-footer">Alexandre ESSONGA</p>
+                <p class="footer-role">Technicien informatique | Administrateur systèmes et réseaux | Développeur Web
+                    &amp; Mobile</p>
+            </div>
+            <nav class="footer-nav" aria-label="Navigation de pied de page">
+                <a href="../index.html#accueil">Accueil</a>
+                <a href="../index.html#apropos">À propos</a>
+                <a href="../index.html#services">Services</a>
+                <a href="../index.html#competences">Compétences</a>
+                <a href="projet.html">Projets</a>
+                <a href="../index.html#contact">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <a href="https://github.com/Alex132006" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://t.me/Essongapea" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://wa.me/79303348996" target="_blank" rel="noopener">WhatsApp</a>
+            </div>
         </div>
-    </section>
+        <p class="copyright">© <span id="currentYear"></span> Alexandre ESSONGA — Tous droits réservés.</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Revenir en haut de la page">↑</button>
+
+    <script src="../js/script.js"></script>
 </body>
-<script src="js\script.js"></script>
 
 </html>
