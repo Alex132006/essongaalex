@@ -166,7 +166,7 @@
     // Limite simple de soumissions (anti-spam basique)
     let lastSubmit = 0;
 
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
       statusEl.textContent = "";
 
@@ -199,30 +199,43 @@
       if (!valid) return;
 
       lastSubmit = now;
+      const submitButton = form.querySelector('button[type="submit"]');
+      const originalButtonText = submitButton ? submitButton.textContent : "";
 
-      /* ---------------------------------------------------------
-         IMPORTANT : aucun service d'envoi n'est configuré.
-         On ne prétend PAS que l'e-mail a été envoyé.
-         Pour activer l'envoi réel, voir le README.md (Formspree).
-         --------------------------------------------------------- */
-      statusEl.textContent =
-        "Formulaire validé, mais l'envoi réel n'est pas encore configuré. " +
-        "Contactez-moi directement par e-mail : essongapea.b.a@gmail.com.";
+      if (submitButton) {
+        submitButton.disabled = true;
+        submitButton.textContent = "Envoi en cours...";
+      }
+      statusEl.textContent = "Envoi du message en cours...";
+
+      try {
+        const response = await fetch(
+          "https://formsubmit.co/ajax/essongapea.b.a@gmail.com",
+          {
+            method: "POST",
+            body: new FormData(form),
+            headers: { Accept: "application/json" }
+          }
+        );
+        const result = await response.json();
+
+        if (!response.ok) {
+          throw new Error(result.message || "Erreur lors de l'envoi.");
+        }
+
+        form.reset();
+        statusEl.textContent =
+          "Votre message a été envoyé. Merci pour votre contact.";
+      } catch (error) {
+        statusEl.textContent =
+          "Impossible d'envoyer le message pour le moment. " +
+          "Vous pouvez me contacter directement par e-mail.";
+      } finally {
+        if (submitButton) {
+          submitButton.disabled = false;
+          submitButton.textContent = originalButtonText;
+        }
+      }
     });
-
-    /* Version "connectée" à un service (exemple avec Formspree)
-       — à décommenter après avoir configuré l'endpoint dans le README :
-
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const data = new FormData(form);
-      const res = await fetch("https://formspree.io/f/VOTRE_ID", {
-        method: "POST", body: data, headers: { Accept: "application/json" }
-      });
-      statusEl.textContent = res.ok
-        ? "Message envoyé. Merci !"
-        : "Erreur lors de l'envoi. Réessayez.";
-    });
-    */
   }
 })();

@@ -1,27 +1,23 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description"
-        content="Portfolio professionnel d'Alexandre ESSONGA — Technicien informatique, Administrateur systèmes et réseaux, Développeur Web & Mobile à Brazzaville, République du Congo." />
-    <meta name="author" content="Alexandre ESSONGA" />
-    <meta name="keywords"
-        content="Alexandre ESSONGA, technicien informatique, administrateur systèmes et réseaux, développeur web, développeur mobile, Brazzaville, Congo" />
-    <meta property="og:title" content="Alexandre ESSONGA — Portfolio professionnel" />
-    <meta property="og:description"
-        content="Technicien informatique | Administrateur systèmes et réseaux | Développeur Web & Mobile." />
-    <meta property="og:type" content="website" />
-    <title>Alexandre ESSONGA — Technicien informatique & Développeur Web</title>
-    <link rel="stylesheet" href="frontend/css/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel d'Alexandre ESSONGA, Technicien informatique, Administrateur systèmes et réseaux et Développeur Web & Mobile basé à Brazzaville, République du Congo.">
+    <meta name="author" content="ESSONGA Pea Alexandre Berenger">
+    <meta name="keywords" content="Alexandre ESSONGA, technicien informatique, administrateur systèmes réseaux, développeur web mobile, Brazzaville, République du Congo">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Alexandre ESSONGA — Technicien informatique & Développeur">
+    <meta property="og:description" content="Maintenance informatique, administration systèmes et réseaux et développement Web & Mobile.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <title>Alexandre ESSONGA — Technicien informatique & Développeur Web & Mobile</title>
+    <link rel="stylesheet" href="frontend/css/style.css">
 </head>
-
 <body>
-
     <header class="navbar" id="navbar">
         <div class="container nav-inner">
-            <a href="#accueil" class="brand">Alexandre<span>ESSONGA</span></a>
+            <a href="#accueil" class="brand" aria-label="Retour à l'accueil">Alexandre<span>ESSONGA</span></a>
             <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
@@ -29,8 +25,8 @@
                 <a href="#accueil" class="nav-link active">Accueil</a>
                 <a href="#apropos" class="nav-link">À propos</a>
                 <a href="#services" class="nav-link">Services</a>
-                <a href="frontend/html/service.html" class="nav-link">Compétences</a>
-                <a href="projet.html" class="nav-link">Projets</a>
+                <a href="#competences" class="nav-link">Compétences</a>
+                <a href="#projets" class="nav-link">Projets</a>
                 <a href="#experiences" class="nav-link">Expériences</a>
                 <a href="#formation" class="nav-link">Formation</a>
                 <a href="#contact" class="nav-link">Contact</a>
@@ -39,37 +35,24 @@
     </header>
 
     <main>
-
         <section id="accueil" class="hero section">
             <div class="container hero-grid">
                 <div class="hero-text">
-                    <!-- <p class="eyebrow">Portfolio professionnel</p> -->
+                    <p class="eyebrow">Portfolio professionnel</p>
                     <h1>Alexandre ESSONGA</h1>
-                    <p></p>
-                    <p class="role">Technicien informatique | Administrateur systèmes et réseaux | Développeur Web &amp;
-                        Mobile</p>
-                    <p class="lead">
-                        « Passionné par les technologies informatiques, possedant des compétences en maintenance
-                        informatique,
-                        administration systèmes et réseaux, assistance aux utilisateurs et développement de solutions
-                        Web et mobiles.
-                        Je souhaite mettre mes compétences au service des entreprises et contribuer à leurs projets
-                        numériques. »
-                    </p>
-                    <p class="location"> Brazzaville, République du Congo</p>
+                    <p class="role">Technicien informatique | Administrateur systèmes et réseaux | Développeur Web &amp; Mobile</p>
+                    <p class="lead">Technicien informatique basé à Brazzaville, avec une expérience en maintenance, support technique, assistance aux utilisateurs et administration des infrastructures informatiques.</p>
+                    <p class="location">Brazzaville, République du Congo</p>
                     <div class="hero-actions">
-                        <a href="#contact" class="btn btn-primary">Contacter</a>
-                        <a href="#projets" class="btn btn-outline">Mes projets</a>
-                        <a href="documents/CV-Alexandre-ESSONGA.pdf" class="btn btn-ghost" download>Télécharger mon CV
-                            (PDF)</a>
+                        <a href="#contact" class="btn btn-primary">Me contacter</a>
+                        <a href="#projets" class="btn btn-outline">Voir mes projets</a>
+                        <a href="documents/CV-Alexandre-ESSONGA.pdf" class="btn btn-ghost" download>Télécharger mon CV (PDF)</a>
                     </div>
                 </div>
                 <div class="hero-photo">
                     <div class="photo-frame">
-                        <img src="img-profil/essongaalex.PNG" alt="Photo professionnelle d'Alexandre ESSONGA"
-                            onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');" />
-                        <div class="photo-fallback">Emplacement réservé<br /><small>Ajoutez
-                                <code>images/photo-profil.jpg</code></small></div>
+                        <img src="img-profil/essongaalex.PNG" alt="Portrait professionnel d'Alexandre ESSONGA" width="280" height="280" loading="eager" onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');">
+                        <div class="photo-fallback">Photo professionnelle<br><small>Emplacement réservé</small></div>
                     </div>
                 </div>
             </div>
@@ -80,27 +63,19 @@
                 <h2 class="section-title">À propos</h2>
                 <div class="about-grid">
                     <div class="card">
-                        <h3>Profil</h3>
-                        <p>
-                            Je suis <strong>Alexandre ESSONGA</strong>, technicien informatique polyvalent basé à
-                            Brazzaville.
-                            Mon parcours m'a permis de développer des compétences solides en maintenance informatique,
-                            administration systèmes et réseaux, assistance aux utilisateurs ainsi qu'en développement de
-                            solutions Web et mobiles.
-                        </p>
-                        <p>
-                            Mon objectif est d'accompagner les entreprises, les organisations et les particuliers dans
-                            la fiabilité de leurs infrastructures et la réussite de leurs projets numériques.
-                        </p>
+                        <h3>Profil professionnel</h3>
+                        <p>Je suis ESSONGA Pea Alexandre Berenger, Technicien informatique, Administrateur systèmes et réseaux et Développeur Web &amp; Mobile, basé à Brazzaville, en République du Congo.</p>
+                        <p>Mon parcours professionnel comprend des expériences en maintenance informatique, support technique, assistance aux utilisateurs et administration des infrastructures informatiques.</p>
+                        <p>J'interviens également dans la conception et le développement de solutions numériques, notamment des sites Web et des applications, en utilisant différentes technologies de développement.</p>
                     </div>
                     <div class="card">
                         <h3>Domaines d'intervention</h3>
                         <ul class="check-list">
                             <li>Maintenance informatique et assistance aux utilisateurs</li>
-                            <li>Administration systèmes et réseaux</li>
-                            <li>Développement Web (HTML5, CSS3, JavaScript, MySQL, Node js)</li>
-                            <li>Développement d'applications mobiles</li>
-                            <li>Conception de solutions numériques sur mesure</li>
+                            <li>Administration des systèmes Windows et Linux</li>
+                            <li>Configuration et diagnostic des réseaux informatiques</li>
+                            <li>Développement de sites Web responsives</li>
+                            <li>Conception d'applications Web et mobiles</li>
                         </ul>
                     </div>
                 </div>
@@ -110,315 +85,325 @@
         <section id="services" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">Services professionnels</h2>
-                <p class="section-intro">Quatre domaines d'expertise, présentés avec la même importance.</p>
-
+                <p class="section-intro">Prestations techniques adaptées aux entreprises, organisations et particuliers.</p>
                 <div class="services-grid">
-                    <!-- Service 1 -->
                     <article class="card service-card">
-                        <div class="service-icon" aria-hidden="true"></div>
-                        <h3>Développement Web</h3>
-                        <p>Conception et développement de sites Internet modernes, professionnels, responsives et
-                            adaptés aux besoins des entreprises, des entrepreneurs, des organisations et des
-                            particuliers.</p>
+                        <h3>Maintenance informatique</h3>
                         <ul class="check-list small">
-                            <li>Conception et intégration HTML5 / CSS3</li>
-                            <li>Développement JavaScript</li>
-                            <li>Interfaces responsives</li>
-                            <li>Fonctionnalités dynamiques</li>
-                            <li>Intégration bases de données MySQL</li>
-                            <li>Formulaires interactifs</li>
-                            <li>Solutions de paiement (si nécessaire)</li>
-                            <li>Maintenance et amélioration</li>
+                            <li>Installation et configuration des ordinateurs</li>
+                            <li>Diagnostic et réparation des problèmes logiciels</li>
+                            <li>Maintenance préventive et corrective</li>
+                            <li>Installation de logiciels</li>
                         </ul>
-                        <a href="frontend/html/service.html" class="btn btn-outline">Voir les types de sites</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un service</a>
                     </article>
-
                     <article class="card service-card">
-                        <div class="service-icon" aria-hidden="true"></div>
-                        <h3>Développement d'applications mobiles</h3>
-                        <p>Conception et développement de solutions mobiles destinées aux entreprises, aux entrepreneurs
-                            et aux particuliers.</p>
+                        <h3>Support informatique</h3>
                         <ul class="check-list small">
-                            <li>Création d'applications Android et iOS</li>
-                            <li>Conception d'interfaces mobiles</li>
-                            <li>Applications de gestion</li>
-                            <li>Solutions mobiles professionnelles</li>
-                            <li>Adaptation aux besoins des clients</li>
-                            <li>Maintenance et amélioration</li>
+                            <li>Assistance aux utilisateurs</li>
+                            <li>Résolution des incidents</li>
+                            <li>Configuration des postes de travail</li>
+                            <li>Accompagnement technique</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un service</a>
                     </article>
-
                     <article class="card service-card">
-                        <div class="service-icon" aria-hidden="true"></div>
                         <h3>Administration systèmes et réseaux</h3>
-                        <p>Installation, configuration, administration et maintenance des systèmes informatiques et des
-                            infrastructures réseau.</p>
                         <ul class="check-list small">
-                            <li>Installation et configuration Windows / Linux</li>
-                            <li>Administration Windows Server</li>
-                            <li>Gestion des utilisateurs (Active Directory)</li>
-                            <li>Configuration routeurs et commutateurs</li>
-                            <li>Réseaux TCP/IP</li>
-                            <li>Maintenance informatique</li>
-                            <li>Sécurisation des systèmes</li>
-                            <li>Gestion et suivi des équipements</li>
+                            <li>Installation et configuration de systèmes Windows et Linux</li>
+                            <li>Administration des utilisateurs</li>
+                            <li>Configuration des routeurs et switches</li>
+                            <li>Installation et configuration de réseaux informatiques</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un service</a>
                     </article>
-
                     <article class="card service-card">
-                        <div class="service-icon" aria-hidden="true"></div>
-                        <h3>Assistance et support aux utilisateurs</h3>
-                        <p>Accompagnement technique des utilisateurs afin de garantir le bon fonctionnement de leurs
-                            équipements et outils informatiques.</p>
+                        <h3>Développement Web</h3>
                         <ul class="check-list small">
-                            <li>Assistance et support aux utilisateurs</li>
-                            <li>Diagnostic des incidents</li>
-                            <li>Résolution des problèmes techniques</li>
-                            <li>Installation et configuration de logiciels</li>
-                            <li>Maintenance des ordinateurs et périphériques</li>
-                            <li>Conseils techniques</li>
-                            <li>Assistance à l'utilisation des applications</li>
+                            <li>Création de sites Web professionnels</li>
+                            <li>Développement de sites vitrines</li>
+                            <li>Création de plateformes Web</li>
+                            <li>Développement de solutions adaptées aux entreprises</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un projet</a>
+                    </article>
+                    <article class="card service-card">
+                        <h3>Développement d'applications</h3>
+                        <ul class="check-list small">
+                            <li>Conception d'applications Web</li>
+                            <li>Développement de solutions numériques</li>
+                            <li>Conception d'applications mobiles</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un projet</a>
                     </article>
                 </div>
+            </div>
+        </section>
 
-                <section id="projets" class="section section-alt">
-                    <div class="container">
-                        <h2 class="section-title">Projets et réalisations</h2>
-                        <p class="section-intro">
-                            Les projets ci-dessous sont présentés avec leur statut réel.
-                        </p>
-                        <div class="projects-grid">
+        <section id="competences" class="section">
+            <div class="container">
+                <h2 class="section-title">Compétences techniques</h2>
+                <p class="section-intro">Compétences organisées par domaine d'expertise.</p>
+                <div class="skills-grid">
+                    <article class="card skill-card">
+                        <h3>Maintenance informatique</h3>
+                        <ul class="skill-list">
+                            <li>Maintenance préventive et corrective</li>
+                            <li>Diagnostic des pannes informatiques</li>
+                            <li>Installation et configuration des systèmes</li>
+                            <li>Installation de logiciels et pilotes</li>
+                            <li>Assistance et support utilisateur</li>
+                            <li>Gestion du matériel informatique</li>
+                        </ul>
+                    </article>
+                    <article class="card skill-card">
+                        <h3>Administration systèmes</h3>
+                        <ul class="tag-list">
+                            <li>Windows 10</li><li>Windows 11</li><li>Windows Server</li>
+                            <li>Ubuntu</li><li>Linux</li><li>Active Directory</li>
+                            <li>Utilisateurs et permissions</li><li>Postes de travail</li>
+                        </ul>
+                    </article>
+                    <article class="card skill-card">
+                        <h3>Réseaux informatiques</h3>
+                        <ul class="tag-list">
+                            <li>TCP/IP</li><li>IPv4</li><li>Routeurs</li><li>Switches</li>
+                            <li>LAN</li><li>WLAN</li><li>VLAN</li><li>DHCP</li><li>DNS</li>
+                            <li>Cisco Packet Tracer</li><li>Notions de sécurité</li>
+                        </ul>
+                    </article>
+                    <article class="card skill-card">
+                        <h3>Développement Web</h3>
+                        <ul class="tag-list">
+                            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Node.js</li>
+                            <li>Express.js</li><li>MySQL</li><li>Sites responsives</li>
+                            <li>Interfaces utilisateur</li><li>Applications Web</li>
+                        </ul>
+                    </article>
+                    <article class="card skill-card">
+                        <h3>Outils informatiques</h3>
+                        <ul class="tag-list">
+                            <li>Visual Studio Code</li><li>Git</li><li>GitHub</li>
+                            <li>Cisco Packet Tracer</li><li>Microsoft Word</li>
+                            <li>Microsoft Excel</li><li>Microsoft PowerPoint</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                            <article class="card project-card">
-                                <div class="project-thumb">
-                                    <img src="images/projet-restaurant.jpg"
-                                        alt="Aperçu du projet de site Web de restaurant"
-                                        onerror="this.style.display='none'; this.parentElement.classList.add('thumb-placeholder');" />
-                                    <div class="thumb-fallback">Capture à
-                                        ajouter<br /><small>images/projet-restaurant.jpg</small></div>
-                                </div>
-                                <div class="project-body">
-                                    <span class="badge badge-progress">En cours</span>
-                                    <h3>Site Web de restaurant</h3>
-                                    <p>Conception d'un site vitrine pour restaurant : présentation du menu, galerie,
-                                        informations pratiques et formulaire de contact.</p>
-                                    <p class="tech"><strong>Technologies :</strong> HTML5, CSS3, JavaScript</p>
-                                </div>
-                            </article>
+        <section id="projets" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Portfolio — Mes réalisations</h2>
+                <p class="section-intro">Les projets sont présentés avec leur statut réel.</p>
+                <div class="projects-grid">
+                    <article class="card project-card">
+                        <div class="project-thumb thumb-placeholder">
+                            <div class="thumb-fallback">Capture CONGO CLEAN<br><small>À ajouter ultérieurement</small></div>
+                        </div>
+                        <div class="project-body">
+                            <span class="badge badge-progress">Projet professionnel</span>
+                            <h3>CONGO CLEAN</h3>
+                            <p>Plateforme Web professionnelle conçue pour EMA TECH pour l'entreprise de nettoyage CONGO CLEAN, basée à Brazzaville.</p>
+                            <p>Fonctionnalités envisagées : présentation de l'entreprise et des services, demande de devis, réservation, gestion des clients, réservations, services, tarifs, personnel, équipes et interventions, tableau de bord administratif et suivi des interventions.</p>
+                            <p class="tech"><strong>Technologies :</strong> À préciser selon l'implémentation finale</p>
+                        </div>
+                    </article>
+                    <article class="card project-card">
+                        <div class="project-thumb thumb-placeholder">
+                            <div class="thumb-fallback">Capture EMA TRANS<br><small>Projet en conception</small></div>
+                        </div>
+                        <div class="project-body">
+                            <span class="badge badge-study">En conception</span>
+                            <h3>EMA TRANS</h3>
+                            <p>Application multiservices conçue autour de plusieurs profils utilisateurs.</p>
+                            <p>Fonctionnalités envisagées : gestion des utilisateurs, inscription et authentification, gestion des rôles, gestion des services, interface utilisateur et tableau de bord.</p>
+                            <p class="tech"><strong>Technologies étudiées :</strong> React, Firebase, GitHub</p>
+                        </div>
+                    </article>
+                    <article class="card project-card">
+                        <div class="project-thumb thumb-placeholder">
+                            <div class="thumb-fallback">Capture E.M.A RESTAURANT<br><small>Projet en conception</small></div>
+                        </div>
+                        <div class="project-body">
+                            <span class="badge badge-study">En conception</span>
+                            <h3>E.M.A RESTAURANT</h3>
+                            <p>Site Web de restauration prévu avec présentation des produits, services et menus.</p>
+                            <p>Fonctionnalités : catalogue des produits, présentation des menus, commandes en ligne envisagées et interface responsive.</p>
+                            <p class="tech"><strong>Technologies :</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </article>
+                    <article class="card project-card">
+                        <div class="project-thumb thumb-placeholder">
+                            <div class="thumb-fallback">Capture CASTELLO RESTAURANT<br><small>Capture à ajouter</small></div>
+                        </div>
+                        <div class="project-body">
+                            <span class="badge badge-study">À l'étude</span>
+                            <h3>CASTELLO RESTAURANT</h3>
+                            <p>Site Web destiné à présenter un restaurant, ses produits, ses services et son identité visuelle.</p>
+                            <p class="tech"><strong>Technologies :</strong> À préciser avec la réalisation</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                            <article class="card project-card">
-                                <div class="project-thumb">
-                                    <img src="images/projet-ema.jpg" alt="Aperçu du projet EMA Restaurant"
-                                        onerror="this.style.display='none'; this.parentElement.classList.add('thumb-placeholder');" />
-                                    <div class="thumb-fallback">Capture à
-                                        ajouter<br /><small>images/projet-ema.jpg</small>
-                                    </div>
-                                </div>
-                                <div class="project-body">
-                                    <span class="badge badge-progress">En cours</span>
-                                    <h3>EMA Restaurant</h3>
-                                    <p>Projet de site Web pour l'enseigne EMA Restaurant : présentation de
-                                        l'établissement, menu
-                                        et contact.</p>
-                                    <p class="tech"><strong>Technologies :</strong> HTML5, CSS3, JavaScript</p>
-                                </div>
-                            </article>
+        <section id="experiences" class="section">
+            <div class="container">
+                <h2 class="section-title">Expériences professionnelles</h2>
+                <div class="timeline">
+                    <article class="timeline-item card">
+                        <h3>Хаум Банк — Moscou, Russie</h3>
+                        <p class="meta">Technicien informatique · Novembre 2025 – Mars 2026</p>
+                        <ul class="check-list small">
+                            <li>Maintenance du matériel informatique</li>
+                            <li>Assistance technique aux utilisateurs</li>
+                            <li>Diagnostic et résolution des incidents informatiques</li>
+                            <li>Interventions techniques sur les équipements</li>
+                            <li>Suivi du bon fonctionnement des installations informatiques</li>
+                        </ul>
+                    </article>
+                    <article class="timeline-item card">
+                        <h3>А.Б Логистика — Tver, Russie</h3>
+                        <p class="meta">Technicien informatique / Support informatique · Février 2024 – Août 2025</p>
+                        <ul class="check-list small">
+                            <li>Maintenance informatique</li>
+                            <li>Assistance et support aux utilisateurs</li>
+                            <li>Gestion et suivi des équipements informatiques</li>
+                            <li>Participation à l'administration du réseau</li>
+                            <li>Diagnostic et résolution des problèmes techniques</li>
+                        </ul>
+                    </article>
+                    <article class="timeline-item card">
+                        <h3>Olympic Palace — Brazzaville, République du Congo</h3>
+                        <p class="meta">Technicien informatique · Juillet 2020 – Décembre 2022</p>
+                        <ul class="check-list small">
+                            <li>Maintenance des équipements informatiques</li>
+                            <li>Assistance technique</li>
+                            <li>Installation et configuration des logiciels</li>
+                            <li>Support aux utilisateurs</li>
+                            <li>Participation au bon fonctionnement du matériel informatique</li>
+                        </ul>
+                    </article>
+                    <article class="timeline-item card">
+                        <h3>Radisson Blu — Tver, Russie</h3>
+                        <p class="meta">Chef de rang / Serveur · Hôtellerie et restauration</p>
+                        <ul class="check-list small">
+                            <li>Accueil et prise en charge des clients</li>
+                            <li>Service en salle</li>
+                            <li>Gestion des commandes</li>
+                            <li>Organisation du service</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                            <article class="card project-card">
-                                <div class="project-thumb">
-                                    <img src="images/projet-castello.jpg" alt="Aperçu du projet Castello Restaurant"
-                                        onerror="this.style.display='none'; this.parentElement.classList.add('thumb-placeholder');" />
-                                    <div class="thumb-fallback">Capture à
-                                        ajouter<br /><small>images/projet-castello.jpg</small>
-                                    </div>
-                                </div>
-                                <div class="project-body">
-                                    <span class="badge badge-study">À l'étude</span>
-                                    <h3>Castello Restaurant</h3>
-                                    <p>Projet de site Web pour l'enseigne Castello Restaurant : étude préalable et
-                                        conception de
-                                        l'architecture du site.</p>
-                                    <p class="tech"><strong>Technologies :</strong> HTML5, CSS3, JavaScript</p>
-                                </div>
-                            </article>
+        <section id="formation" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Formation académique</h2>
+                <div class="education-grid">
+                    <article class="card">
+                        <h3>Université RUDN — Russie</h3>
+                        <p class="meta"><strong>Domaine :</strong> Philologie</p>
+                        <p class="meta"><strong>Niveau :</strong> Troisième année</p>
+                        <p class="meta"><strong>Début :</strong> 2023</p>
+                        <p class="meta">Formation suivie à distance depuis Brazzaville.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Université Marien Ngouabi — République du Congo</h3>
+                        <p class="meta"><strong>Domaine :</strong> Journalisme</p>
+                        <p class="meta"><strong>Période :</strong> 2020 – 2022</p>
+                        <p class="meta">Formation suivie jusqu'en deuxième année.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Formation militaire universitaire</h3>
+                        <p class="meta"><strong>Université :</strong> RUDN, Russie</p>
+                        <p class="meta">Formation suivie pendant deux ans.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Formations complémentaires — OpenClassrooms</h3>
+                        <ul class="check-list small">
+                            <li>Développement Web</li>
+                            <li>JavaScript</li>
+                            <li>Administration systèmes et réseaux</li>
+                            <li>Réseaux informatiques</li>
+                            <li>Bureautique</li>
+                        </ul>
+                        <p class="meta">Apprentissages complémentaires, non présentés comme des certifications obtenues.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                            <article class="card project-card">
-                                <div class="project-thumb">
-                                    <div class="thumb-fallback">Emplacement modifiable<br /><small>Projet informatique /
-                                            systèmes</small></div>
-                                </div>
-                                <div class="project-body">
-                                    <span class="badge badge-study">À l'étude</span>
-                                    <h3>Projets informatiques et systèmes</h3>
-                                    <p>Emplacement réservé pour présenter vos projets d'administration systèmes, réseaux
-                                        et
-                                        maintenance informatique.</p>
-                                    <p class="tech"><strong>Technologies :</strong> Windows Server, Active Directory,
-                                        TCP/IP</p>
-                                </div>
-                            </article>
+        <section id="langues" class="section">
+            <div class="container">
+                <h2 class="section-title">Langues</h2>
+                <div class="language-grid">
+                    <div class="card language-card"><strong>Français</strong><span>Avancé</span></div>
+                    <div class="card language-card"><strong>Russe</strong><span>Avancé</span></div>
+                    <div class="card language-card"><strong>Anglais</strong><span>Avancé</span></div>
+                </div>
+            </div>
+        </section>
 
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Contact</h2>
+                <div class="contact-grid">
+                    <div class="card contact-info">
+                        <h3>Coordonnées</h3>
+                        <p><strong>Localisation :</strong><br>Brazzaville, République du Congo</p>
+                        <p><strong>Téléphone :</strong><br><a href="tel:+242064115979">+242 06 411 59 79</a></p>
+                        <p><strong>E-mail :</strong><br><a href="mailto:essongapea.b.a@gmail.com">essongapea.b.a@gmail.com</a></p>
+                        <div class="social-buttons">
+                            <a href="tel:+242064115979" class="btn btn-outline btn-small">Appeler</a>
+                            <a href="mailto:essongapea.b.a@gmail.com" class="btn btn-outline btn-small">E-mail</a>
+                            <a href="https://t.me/Essongapea" target="_blank" rel="noopener" class="btn btn-outline btn-small">Telegram</a>
+                            <a href="https://github.com/Alex132006" target="_blank" rel="noopener" class="btn btn-outline btn-small">GitHub</a>
                         </div>
                     </div>
-                </section>
-
-                <section id="experiences" class="section">
-                    <div class="container">
-                        <h2 class="section-title">Expériences professionnelles</h2>
-                        <p class="section-intro">
-                            Les informations détaillées (dates, missions) seront complétées à partir de votre CV.
-                            Les champs ci-dessous sont modifiables.
-                        </p>
-
-                        <div class="timeline">
-                            <div class="timeline-item card">
-                                <h3>Olympic Palace — Brazzaville</h3>
-                                <p class="meta">Poste : <em>à compléter</em> · Localisation : Brazzaville, République du
-                                    Congo ·
-                                    Dates : <em>à compléter</em></p>
-                                <ul class="check-list small">
-                                    <li>Missions principales : à compléter à partir du CV</li>
-                                    <li>Compétences développées : à compléter</li>
-                                </ul>
+                    <div class="card">
+                        <h3>Formulaire de contact</h3>
+                        <form id="contactForm" novalidate>
+                            <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <div class="form-group">
+                                <label for="name">Nom <span aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" required autocomplete="name">
+                                <small class="error-msg" data-for="name"></small>
                             </div>
-
-                            <div class="timeline-item card">
-                                <h3>А.Б Логистика — Russie</h3>
-                                <p class="meta">Poste : <em>à compléter</em> · Localisation : Russie · Dates : <em>à
-                                        compléter</em></p>
-                                <ul class="check-list small">
-                                    <li>Missions principales : à compléter à partir du CV</li>
-                                    <li>Compétences développées : à compléter</li>
-                                </ul>
+                            <div class="form-group">
+                                <label for="email">Adresse e-mail <span aria-hidden="true">*</span></label>
+                                <input type="email" id="email" name="email" required autocomplete="email">
+                                <small class="error-msg" data-for="email"></small>
                             </div>
-
-                            <div class="timeline-item card">
-                                <h3>Хаум Банк — Russie</h3>
-                                <p class="meta">Poste : <em>à compléter</em> · Localisation : Russie · Dates : <em>à
-                                        compléter</em></p>
-                                <ul class="check-list small">
-                                    <li>Missions principales : à compléter à partir du CV</li>
-                                    <li>Compétences développées : à compléter</li>
-                                </ul>
+                            <div class="form-group">
+                                <label for="subject">Objet <span aria-hidden="true">*</span></label>
+                                <input type="text" id="subject" name="subject" required>
+                                <small class="error-msg" data-for="subject"></small>
                             </div>
-
-                            <div class="timeline-item card">
-                                <h3>Radisson Blu Tver — Russie</h3>
-                                <p class="meta">Poste : <em>à compléter</em> · Localisation : Tver, Russie · Dates :
-                                    <em>à
-                                        compléter</em>
-                                </p>
-                                <ul class="check-list small">
-                                    <li>Missions principales : à compléter à partir du CV</li>
-                                    <li>Compétences développées : à compléter</li>
-                                </ul>
+                            <div class="form-group">
+                                <label for="message">Message <span aria-hidden="true">*</span></label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <small class="error-msg" data-for="message"></small>
                             </div>
-                        </div>
+                            <input type="text" name="website" id="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+                            <button type="submit" class="btn btn-primary">Envoyer</button>
+                            <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                        </form>
                     </div>
-                </section>
-
-                <section id="formation" class="section section-alt">
-                    <div class="container">
-                        <h2 class="section-title">Formation</h2>
-                        <div class="education-grid">
-                            <div class="card">
-                                <h3>RUDN University — Russie</h3>
-                                <p class="meta">Domaine d'études : <em> Phylologie</em></p>
-                                <p class="meta">Période : <em>2024</em></p>
-                                <p class="meta">Période : <em>En cours</em></p>
-                                <p class="meta">Statut : <em>à compléter</em></p>
-                            </div>
-                            <div class="card">
-                                <h3>Université Marien-Ngouabi — République du Congo</h3>
-                                <p class="meta">Domaine d'études : <em>à compléter</em></p>
-                                <p class="meta">Période : <em>à compléter</em></p>
-                                <p class="meta">Statut : <em>à compléter</em></p>
-                            </div>
-                            <div class="card">
-                                <h3>Formations complémentaires en informatique</h3>
-                                <p class="meta">Détails : <em>à compléter à partir du CV</em></p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <section id="contact" class="section">
-                    <div class="container">
-                        <h2 class="section-title">Contact</h2>
-                        <div class="contact-grid">
-
-                            <div class="card contact-info">
-                                <h3>Coordonnées</h3>
-                                <p> <a href="mailto:essongapea.b.a@gmail.com">essongapea.b.a@gmail.com</a></p>
-                                <p> <a href="tel:+242064115979">+242 06 411 59 79</a></p>
-                                <p> Brazzaville, République du Congo</p>
-                                <div class="social-buttons">
-                                    <a href="https://wa.me/79303348996" target="_blank" rel="noopener"
-                                        class="btn btn-outline btn-small">WhatsApp</a>
-                                    <a href="https://t.me/Essongapea" target="_blank" rel="noopener"
-                                        class="btn btn-outline btn-small">Telegram</a>
-                                    <a href="https://www.facebook.com/share/1GE1vRxnSb/?mibextid=wwXIfr" target="_blank"
-                                        rel="noopener" class="btn btn-outline btn-small">Facebook</a>
-                                    <a href="https://github.com/Alex132006" target="_blank" rel="noopener"
-                                        class="btn btn-outline btn-small">GitHub</a>
-                                    <a href="mailto:essongapea.b.a@gmail.com"
-                                        class="btn btn-outline btn-small">E-mail</a>
-                                </div>
-                            </div>
-
-                            <div class="card">
-                                <h3>Formulaire de contact</h3>
-                                <form id="contactForm" novalidate>
-                                    <div class="form-group">
-                                        <label for="name">Nom <span aria-hidden="true">*</span></label>
-                                        <input type="text" id="name" name="name" required autocomplete="name" />
-                                        <small class="error-msg" data-for="name"></small>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="email">Adresse e-mail <span aria-hidden="true">*</span></label>
-                                        <input type="email" id="email" name="email" required autocomplete="email" />
-                                        <small class="error-msg" data-for="email"></small>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="subject">Objet <span aria-hidden="true">*</span></label>
-                                        <input type="text" id="subject" name="subject" required />
-                                        <small class="error-msg" data-for="subject"></small>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="message">Message <span aria-hidden="true">*</span></label>
-                                        <textarea id="message" name="message" rows="5" required></textarea>
-                                        <small class="error-msg" data-for="message"></small>
-                                    </div>
-                                    <!-- Champ anti-spam (honeypot) -->
-                                    <input type="text" name="website" id="website" class="honeypot" tabindex="-1"
-                                        autocomplete="off" aria-hidden="true" />
-                                    <button type="submit" class="btn btn-primary">Envoyer</button>
-                                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
-                                </form>
-                                <p class="form-note">
-                                    <strong>Envoi non configuré :</strong> aucun service d'e-mail n'est encore connecté.
-                                    Le formulaire valide les champs mais n'envoie pas réellement de message.
-                                    Voir le <code>README.md</code> pour connecter un service (ex. Formspree) en quelques
-                                    étapes.
-                                </p>
-                            </div>
-
-                        </div>
-                    </div>
-                </section>
-
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
         <div class="container footer-inner">
             <div>
                 <p class="brand-footer">Alexandre ESSONGA</p>
-                <p class="footer-role">Technicien informatique | Administrateur systèmes et réseaux | Développeur Web
-                    &amp; Mobile</p>
+                <p class="footer-role">Technicien informatique | Administrateur systèmes et réseaux | Développeur Web &amp; Mobile</p>
             </div>
             <nav class="footer-nav" aria-label="Navigation de pied de page">
                 <a href="#accueil">Accueil</a>
@@ -431,17 +416,16 @@
                 <a href="#contact">Contact</a>
             </nav>
             <div class="footer-social">
+                <a href="tel:+242064115979">Téléphone : +242 06 411 59 79</a>
+                <a href="mailto:essongapea.b.a@gmail.com">E-mail : essongapea.b.a@gmail.com</a>
                 <a href="https://github.com/Alex132006" target="_blank" rel="noopener">GitHub</a>
                 <a href="https://t.me/Essongapea" target="_blank" rel="noopener">Telegram</a>
-                <a href="https://wa.me/79303348996" target="_blank" rel="noopener">WhatsApp</a>
+                <span>Brazzaville, République du Congo</span>
             </div>
         </div>
         <p class="copyright">© <span id="currentYear"></span> Alexandre ESSONGA — Tous droits réservés.</p>
     </footer>
-
     <button id="backToTop" class="back-to-top" aria-label="Revenir en haut de la page">↑</button>
-
+    <script src="js/script.js"></script>
 </body>
-<script src="js/script.js"></script>
-
 </html>
