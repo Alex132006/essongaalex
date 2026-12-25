@@ -97,7 +97,7 @@
                             <li>Maintenance préventive et corrective</li>
                             <li>Installation de logiciels</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un service</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
                     </article>
                     <article class="card service-card">
                         <h3>Support informatique</h3>
@@ -107,7 +107,7 @@
                             <li>Configuration des postes de travail</li>
                             <li>Accompagnement technique</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un service</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
                     </article>
                     <article class="card service-card">
                         <h3>Administration systèmes et réseaux</h3>
@@ -117,7 +117,7 @@
                             <li>Configuration des routeurs et switches</li>
                             <li>Installation et configuration de réseaux informatiques</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un service</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
                     </article>
                     <article class="card service-card">
                         <h3>Développement Web</h3>
@@ -127,7 +127,7 @@
                             <li>Création de plateformes Web</li>
                             <li>Développement de solutions adaptées aux entreprises</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un projet</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
                     </article>
                     <article class="card service-card">
                         <h3>Développement d'applications</h3>
@@ -136,7 +136,7 @@
                             <li>Développement de solutions numériques</li>
                             <li>Conception d'applications mobiles</li>
                         </ul>
-                        <a href="#contact" class="btn btn-outline btn-small">Demander un projet</a>
+                        <a href="#contact" class="btn btn-outline btn-small">Demander un devis</a>
                     </article>
                 </div>
             </div>
@@ -369,7 +369,7 @@
             </div>
         </section>
 
-        <section id="contact" class="section section-alt">
+        <section  class="section section-alt">
             <div class="container">
                 <h2 class="section-title">Contact</h2>
                 <div class="contact-grid">
@@ -385,30 +385,30 @@
                             <a href="https://github.com/Alex132006" target="_blank" rel="noopener" class="btn btn-outline btn-small">GitHub</a>
                         </div>
                     </div>
-                    <div class="card">
+                    <div class="card" id="contact">
                         <h3>Formulaire de contact</h3>
                         <form id="contactForm" novalidate>
                             <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
                             <input type="hidden" name="_template" value="table">
                             <input type="hidden" name="_captcha" value="false">
                             <div class="form-group">
-                                <label for="name">Nom <span aria-hidden="true">*</span></label>
-                                <input type="text" id="name" name="name" required autocomplete="name">
+                                <label for="name">Nom <span aria-hidden="true"></span></label>
+                                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Entrez votre nom">
                                 <small class="error-msg" data-for="name"></small>
                             </div>
                             <div class="form-group">
-                                <label for="email">Adresse e-mail <span aria-hidden="true">*</span></label>
-                                <input type="email" id="email" name="email" required autocomplete="email">
+                                <label for="email">Adresse e-mail <span aria-hidden="true"></span></label>
+                                <input type="email" id="email" name="email" required autocomplete="email" placeholder="Entrez votre adresse e-mail">
                                 <small class="error-msg" data-for="email"></small>
                             </div>
                             <div class="form-group">
-                                <label for="subject">Objet <span aria-hidden="true">*</span></label>
-                                <input type="text" id="subject" name="subject" required>
+                                <label for="subject">Objet <span aria-hidden="true"></span></label>
+                                <input type="text" id="subject" name="subject" required placeholder="Entrez l'objet de votre message">
                                 <small class="error-msg" data-for="subject"></small>
                             </div>
                             <div class="form-group">
-                                <label for="message">Message <span aria-hidden="true">*</span></label>
-                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <label for="message">Message <span aria-hidden="true"></span></label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Indiquez votre message ici"></textarea>
                                 <small class="error-msg" data-for="message"></small>
                             </div>
                             <input type="text" name="website" id="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
