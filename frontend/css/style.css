@@ -408,6 +408,19 @@ img {
   color: var(--text);
 }
 
+.hero-actions .btn {
+  border-color: #475569;
+  background: #334155;
+  color: var(--text);
+  box-shadow: none;
+}
+
+.hero-actions .btn:hover {
+  border-color: #64748B;
+  background: #475569;
+  color: var(--text);
+}
+
 .btn-small {
   min-height: 38px;
   padding: 7px 12px;
@@ -597,6 +610,12 @@ img {
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 18px;
+}
+
+.projects-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
 }
 
 .badge {
@@ -974,13 +993,15 @@ img {
   }
 
   .hero-actions {
-    display: grid;
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .hero-actions .btn {
-    width: 50%;
-    height: 10px;
+    width: auto;
+    height: auto;
   }
 
   .footer-inner {

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration Congo Clean</title>
+  <desc id="desc">Composition originale évoquant la propreté et les services de nettoyage.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#102C45"/></linearGradient></defs>
+  <rect width="720" height="420" rx="24" fill="url(#bg)"/><circle cx="530" cy="203" r="149" fill="#14B8A6" opacity=".1"/>
+  <path d="m440 155 38-48h58l34 48v150H440V155Z" fill="#1E293B" stroke="#38BDF8" stroke-width="4"/>
+  <path d="M466 107v-25h48v25M470 188h70v56h-70z" fill="#0B1220" stroke="#334155" stroke-width="3"/><path d="m484 215 13 13 29-31" fill="none" stroke="#14B8A6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M567 112v-29m-12 14h24M603 163v-20m-9 10h18M414 95V76m-9 10h18" stroke="#38BDF8" stroke-width="4"/>
+  <path d="M74 126h181M74 151h130" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+  <text x="58" y="235" fill="#94A3B8" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">SITE VITRINE · BRAZZAVILLE</text>
+  <text x="56" y="291" fill="#fff" font-family="Arial,sans-serif" font-size="39" font-weight="700">CONGO CLEAN</text>
+  <text x="58" y="331" fill="#14B8A6" font-family="Arial,sans-serif" font-size="18">Conçu par EMA TECH</text>
+</svg>

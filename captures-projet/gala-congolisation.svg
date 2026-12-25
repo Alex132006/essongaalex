@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="title desc">
+  <title id="title">Illustration Gala Congolisation</title>
+  <desc id="desc">Composition originale sur le thème d’un gala et de ses billets.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#14294D"/></linearGradient></defs>
+  <rect width="720" height="420" rx="24" fill="url(#bg)"/><circle cx="550" cy="152" r="132" fill="#2563EB" opacity=".2"/>
+  <path d="M460 74v78m-30-39h60M552 54v56m-24-28h48M626 199v48m-21-24h42" stroke="#38BDF8" stroke-width="4" opacity=".8"/>
+  <path d="M390 258c0-14 11-25 25-25h180c14 0 25 11 25 25v75c-14 0-25 11-25 25H415c0-14-11-25-25-25v-75Z" fill="#1E293B" stroke="#334155" stroke-width="3"/>
+  <path d="M482 240v102" stroke="#94A3B8" stroke-width="3" stroke-dasharray="7 8"/><text x="412" y="290" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">SINGLE</text><text x="510" y="290" fill="#fff" font-family="Arial,sans-serif" font-size="20" font-weight="700">COUPLE</text>
+  <text x="58" y="155" fill="#94A3B8" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">SITE ÉVÉNEMENTIEL</text>
+  <text x="56" y="217" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="700">GALA</text>
+  <text x="56" y="263" fill="#38BDF8" font-family="Arial,sans-serif" font-size="32" font-weight="700">CONGOLISATION</text>
+  <path d="M62 300h155" stroke="#14B8A6" stroke-width="5" stroke-linecap="round"/>
+</svg>

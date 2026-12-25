@@ -39,18 +39,6 @@
   display: none;
 }
 
-.web-type-card .icon {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  margin-bottom: 14px;
-  border: 1px solid rgba(196,181,253,.16);
-  border-radius: 12px;
-  background: rgba(139,92,246,.08);
-  font-size: 1.25rem;
-}
-
 .web-type-card h4 {
   margin-bottom: 8px;
   font-size: 1rem;

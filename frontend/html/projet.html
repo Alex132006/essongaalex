@@ -3,16 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio des projets informatiques d'Alexandre ESSONGA : plateformes Web, applications multiservices et sites de restauration.">
-    <title>Projets — Alexandre ESSONGA</title>
+    <meta name="description" content="Découvrez les projets web et numériques réalisés ou conçus par Alexandre ESSONGA, avec leurs fonctionnalités, technologies et liens disponibles.">
+    <meta name="author" content="ESSONGA Pea Alexandre Berenger">
+    <title>Mes projets — Alexandre ESSONGA</title>
     <link rel="icon" type="image/png" href="../../img-profil/essongaalex.PNG">
     <link rel="apple-touch-icon" href="../../img-profil/essongaalex.PNG">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/projet.css">
 </head>
-<body>
+<body class="projects-page">
     <header class="navbar" id="navbar">
         <div class="container nav-inner">
-            <a href="../../index.html#accueil" class="brand">Alexandre<span>ESSONGA</span></a>
+            <a href="../../index.html#accueil" class="brand" aria-label="Alexandre ESSONGA, accueil">Alexandre<span>ESSONGA</span></a>
             <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
@@ -21,7 +23,7 @@
                 <a href="../../index.html#apropos" class="nav-link">À propos</a>
                 <a href="../../index.html#services" class="nav-link">Services</a>
                 <a href="../../index.html#competences" class="nav-link">Compétences</a>
-                <a href="#projets" class="nav-link active">Projets</a>
+                <a href="projet.html" class="nav-link active" aria-current="page">Mes projets</a>
                 <a href="../../index.html#experiences" class="nav-link">Expériences</a>
                 <a href="../../index.html#formation" class="nav-link">Formation</a>
                 <a href="../../index.html#contact" class="nav-link">Contact</a>
@@ -30,93 +32,56 @@
     </header>
 
     <main>
-        <section id="projets" class="section" style="padding-top: 140px;">
+        <section class="projects-hero">
             <div class="container">
-                <h1 class="section-title">Mes réalisations</h1>
-                <p class="section-intro">Présentation des projets, avec leur statut réel et les informations disponibles.</p>
-                <div class="projects-grid">
-                    <article class="card project-card">
-                        <div class="project-body">
-                            <span class="badge badge-done">Projet réalisé</span>
-                            <h2>GABOMA NEW YEAR GALA 2026</h2>
-                            <p><strong>Type :</strong> Plateforme Web événementielle.</p>
-                            <p><strong>Contexte :</strong> Événement organisé à Tver, en Russie, par la communauté gabonaise.</p>
-                            <p>Développement d’une plateforme permettant de consulter les catégories de billets Standard et Premium, connaître les tarifs et avantages, renseigner les informations personnelles, réserver un billet et payer en ligne via les solutions Tinkoff et Sberbank.</p>
-                            <p>Un espace d’administration permet aux organisateurs de consulter les achats et de gérer les informations des participants.</p>
-                            <p class="tech"><strong>Technologies :</strong> HTML5, CSS3, JavaScript, EmailJS</p>
-                            <div class="project-actions">
-                                <a href="https://gaboma-new-year.vercel.app/" target="_blank" rel="noopener" class="btn btn-outline btn-small">Voir le projet</a>
-                                <a href="https://github.com/Alex132006/gaboma-new-year.git" target="_blank" rel="noopener" class="btn btn-ghost btn-small">Code GitHub</a>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="card project-card">
-                        <div class="project-body">
-                            <span class="badge badge-done">Projet réalisé</span>
-                            <h2>GALA CONGOLISATION</h2>
-                            <p>Site web événementiel présentant le Gala Congolisation et ses deux formules de participation : Single et Couple, avec un tarif spécifique pour chaque catégorie.</p>
-                            <p class="tech"><strong>Technologies :</strong> HTML5, CSS3, JavaScript</p>
-                            <div class="project-actions">
-                                <a href="https://gala-congolisation.vercel.app" target="_blank" rel="noopener" class="btn btn-outline btn-small">Voir le projet</a>
-                                <a href="https://github.com/Alex132006/Gala-congolisation.git" target="_blank" rel="noopener" class="btn btn-ghost btn-small">Code source</a>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="card project-card">
-                        <div class="project-body">
-                            <span class="badge badge-done">Site vitrine déployé</span>
-                            <h2>CONGO CLEAN</h2>
-                            <p><strong>Type :</strong> Site vitrine et plateforme de présentation de services.</p>
-                            <p><strong>Prestataire :</strong> EMA TECH.</p>
-                            <p><strong>Client :</strong> CONGO CLEAN, entreprise de nettoyage basée à Brazzaville.</p>
-                            <p>Le site présente l'entreprise, ses services et tarifs indicatifs, ses offres, des témoignages, une galerie, les quartiers desservis et ses coordonnées.</p>
-                            <p>Les interfaces de réservation et de demande de devis comprennent des formulaires, validations et récapitulatifs. Leur soumission n'est toutefois pas reliée à une API déployée. Le tableau d'administration figure dans le dépôt, mais ses données ne sont pas connectées en production.</p>
-                            <p class="tech"><strong>Technologies :</strong> HTML5, CSS3, JavaScript natif. Le dépôt contient aussi un backend Node.js / Express et un schéma MySQL, non reliés au site publié.</p>
-                            <div class="project-actions">
-                                <a href="https://congoclean.netlify.app/" target="_blank" rel="noopener" class="btn btn-outline btn-small">Voir le site</a>
-                                <a href="https://github.com/Alex132006/congoclean.git" target="_blank" rel="noopener" class="btn btn-ghost btn-small">Dépôt GitHub</a>
-                            </div>
-                        </div>
-                    </article>
+                <p class="eyebrow">Portfolio de réalisations</p>
+                <h1>Mes projets</h1>
+                <p class="projects-lead">Des projets web et numériques réalisés ou en conception. Chaque fiche distingue les fonctions vérifiées, les éléments prévus et les informations qui restent à confirmer.</p>
+                <a class="btn btn-outline github-link" href="https://github.com/Alex132006" target="_blank" rel="noopener noreferrer">
+                    Retrouver mes dépôts sur GitHub
+                </a>
+            </div>
+        </section>
 
-                    <article class="card project-card">
-                        <div class="project-body">
-                            <span class="badge badge-study">En conception</span>
-                            <h2>EMA TRANS</h2>
-                            <p><strong>Type :</strong> Application multiservices.</p>
-                            <p>Projet de conception avec une architecture permettant la gestion de différents profils utilisateurs.</p>
-                            <p>Gestion des utilisateurs, inscription et authentification, gestion des rôles, gestion des services, interface utilisateur et tableau de bord.</p>
-                            <p class="tech"><strong>Technologies étudiées :</strong> React, Firebase, GitHub</p>
-                        </div>
-                    </article>
-
-                    <article class="card project-card">
-                        <div class="project-body">
-                            <span class="badge badge-study">En conception</span>
-                            <h2>E.M.A RESTAURANT</h2>
-                            <p><strong>Type :</strong> Site Web de restauration.</p>
-                            <p>Conception d'un site Web avec présentation des produits, des services et des menus.</p>
-                            <p>Catalogue des produits, présentation des menus, commandes en ligne envisagées et interface responsive.</p>
-                            <p class="tech"><strong>Technologies :</strong> HTML, CSS, JavaScript</p>
-                            <div class="project-actions">
-                                <a href="https://emarestaurant.netlify.app/" target="_blank" rel="noopener" class="btn btn-outline btn-small">Voir le site</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="card project-card">
-                        <div class="project-body">
-                            <span class="badge badge-done">Projet réalisé</span>
-                            <h2>CASTELLO RESTAURANT</h2>
-                            <p><strong>Type :</strong> Site Web de restaurant.</p>
-                            <p>Réalisation d'un site Web présentant le restaurant, ses produits, ses services et son identité visuelle.</p>
-                            <p class="tech"><strong>Technologies :</strong> Non précisées</p>
-                        </div>
-                    </article>
+        <section class="section projects-section" aria-labelledby="projectsHeading">
+            <div class="container">
+                <div class="projects-heading">
+                    <div>
+                        <h2 id="projectsHeading" class="section-title">Réalisations sélectionnées</h2>
+                        <p class="section-intro">Ouvrez une fiche pour consulter la description détaillée, le statut et les liens disponibles. Les visuels sont des illustrations originales, pas des captures d’écran des sites.</p>
+                    </div>
+                    <p class="projects-count" id="projectsCount" aria-live="polite"></p>
                 </div>
+
+                <div class="projects-filters" role="group" aria-label="Filtrer les projets par catégorie">
+                    <button type="button" class="project-filter is-active" data-filter="all" aria-pressed="true">Tous</button>
+                    <button type="button" class="project-filter" data-filter="web" aria-pressed="false">Sites web</button>
+                    <button type="button" class="project-filter" data-filter="application" aria-pressed="false">Applications</button>
+                    <button type="button" class="project-filter" data-filter="professional" aria-pressed="false">Projets professionnels</button>
+                    <button type="button" class="project-filter" data-filter="other" aria-pressed="false">Autres</button>
+                </div>
+
+                <div class="projects-grid projects-catalog" id="projectsGrid"></div>
+                <p class="projects-empty" id="projectsEmpty" hidden>Aucun projet ne correspond à cette catégorie pour le moment.</p>
+                <noscript><p class="projects-empty">Activez JavaScript pour afficher et filtrer les fiches projets.</p></noscript>
             </div>
         </section>
     </main>
+
+    <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+        <div class="dialog-content">
+            <form method="dialog" class="dialog-close-wrap">
+                <button class="dialog-close" aria-label="Fermer les détails">×</button>
+            </form>
+            <p class="eyebrow" id="dialogStatus"></p>
+            <h2 id="dialogTitle"></h2>
+            <p class="dialog-description" id="dialogDescription"></p>
+            <h3>Fonctionnalités et état du projet</h3>
+            <ul class="dialog-details" id="dialogDetails"></ul>
+            <p class="tech dialog-tech" id="dialogTech"></p>
+            <div class="project-actions" id="dialogActions"></div>
+        </div>
+    </dialog>
 
     <footer class="footer">
         <div class="container footer-inner">
@@ -129,18 +94,20 @@
                 <a href="../../index.html#apropos">À propos</a>
                 <a href="../../index.html#services">Services</a>
                 <a href="../../index.html#competences">Compétences</a>
+                <a href="projet.html" aria-current="page">Mes projets</a>
                 <a href="../../index.html#contact">Contact</a>
             </nav>
             <div class="footer-social">
                 <a href="tel:+242064115979">+242 06 411 59 79</a>
                 <a href="mailto:essongapea.b.a@gmail.com">essongapea.b.a@gmail.com</a>
-                <a href="https://github.com/Alex132006" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://t.me/Essongapea" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://github.com/Alex132006" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://t.me/Essongapea" target="_blank" rel="noopener noreferrer">Telegram</a>
             </div>
         </div>
-        <p class="copyright">© <span id="currentYear"></span> Alexandre ESSONGA — Tous droits réservés.</p>
+        <p class="copyright">© <span id="currentYear"></span> Alexandre ESSONGA </p>
     </footer>
     <button id="backToTop" class="back-to-top" aria-label="Revenir en haut de la page">↑</button>
     <script src="../../js/script.js"></script>
+    <script src="../../js/projets.js"></script>
 </body>
 </html>

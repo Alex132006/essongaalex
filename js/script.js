@@ -62,49 +62,49 @@
 
   /* ---------- Données : 15 types de sites Web ---------- */
   const webTypes = [
-    { icon: "🏢", title: "Sites vitrines", cat: "business",
+    { title: "Sites vitrines", cat: "business",
       desc: "Présentation professionnelle de votre activité.",
       examples: "Entreprises, sociétés, cabinets professionnels, garages." },
-    { icon: "🍽️", title: "Sites de restauration", cat: "commerce",
+    { title: "Sites de restauration", cat: "commerce",
       desc: "Menus, galeries et informations pratiques.",
       examples: "Restaurants, bars, fast-foods, pâtisseries, traiteurs." },
-    { icon: "🛒", title: "Sites e-commerce", cat: "commerce",
+    { title: "Sites e-commerce", cat: "commerce",
       desc: "Boutiques en ligne et paiement sécurisé.",
       examples: "Vêtements, téléphones, supermarchés, commerces en ligne." },
-    { icon: "📅", title: "Sites de réservation", cat: "services",
+    { title: "Sites de réservation", cat: "services",
       desc: "Prise de rendez-vous et réservations en ligne.",
       examples: "Hôtels, restaurants, salons de coiffure, agences de voyage." },
-    { icon: "🏘️", title: "Sites immobiliers", cat: "business",
+    { title: "Sites immobiliers", cat: "business",
       desc: "Annonces et catalogues de biens immobiliers.",
       examples: "Agences immobilières, vente de terrains, locations." },
-    { icon: "🎓", title: "Sites éducatifs", cat: "institution",
+    { title: "Sites éducatifs", cat: "institution",
       desc: "Présentation d'établissements et plateformes de cours.",
       examples: "Écoles, universités, centres de formation, cours en ligne." },
-    { icon: "🏥", title: "Sites médicaux", cat: "services",
+    { title: "Sites médicaux", cat: "services",
       desc: "Information et prise de rendez-vous médicaux.",
       examples: "Cliniques, pharmacies, cabinets médicaux." },
-    { icon: "🚚", title: "Sites transport et livraison", cat: "services",
+    { title: "Sites transport et livraison", cat: "services",
       desc: "Réservation de billets et services de livraison.",
       examples: "Agences de transport, billetterie, livraison." },
-    { icon: "💼", title: "Sites de recrutement", cat: "business",
+    { title: "Sites de recrutement", cat: "business",
       desc: "Offres d'emploi et dépôt de candidatures.",
       examples: "Publication d'offres, espace recruteurs, candidatures." },
-    { icon: "🏛️", title: "Sites institutionnels", cat: "institution",
+    { title: "Sites institutionnels", cat: "institution",
       desc: "Sites officiels et espaces d'information.",
       examples: "Administrations, associations, ONG, organisations." },
-    { icon: "📊", title: "Sites de gestion d'entreprise", cat: "business",
+    { title: "Sites de gestion d'entreprise", cat: "business",
       desc: "Outils de gestion interne et suivi d'activité.",
       examples: "Stocks, facturation, clients, employés." },
-    { icon: "📰", title: "Blogs et sites d'actualités", cat: "institution",
+    { title: "Blogs et sites d'actualités", cat: "institution",
       desc: "Publication d'articles et d'informations.",
       examples: "Journaux en ligne, magazines, plateformes d'information." },
-    { icon: "🌍", title: "Sites touristiques", cat: "services",
+    { title: "Sites touristiques", cat: "services",
       desc: "Présentation de destinations et circuits.",
       examples: "Agences de tourisme, circuits, hôtels, excursions." },
-    { icon: "🎉", title: "Sites événementiels", cat: "services",
+    { title: "Sites événementiels", cat: "services",
       desc: "Communication autour d'événements et billetterie.",
       examples: "Mariages, conférences, concerts, billetterie en ligne." },
-    { icon: "⚙️", title: "Applications Web", cat: "business",
+    { title: "Applications Web", cat: "business",
       desc: "Outils professionnels et plateformes de gestion.",
       examples: "Tableaux de bord, espaces clients, outils métiers." }
   ];
@@ -115,7 +115,6 @@
       .map(
         (t) => `
       <article class="card web-type-card" data-cat="${t.cat}">
-        <div class="icon" aria-hidden="true">${t.icon}</div>
         <h4>${t.title}</h4>
         <p>${t.desc}</p>
         <p class="examples"><strong>Exemples :</strong> ${t.examples}</p>
