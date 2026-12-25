@@ -979,7 +979,8 @@ img {
   }
 
   .hero-actions .btn {
-    width: 100%;
+    width: 50%;
+    height: 10px;
   }
 
   .footer-inner {
